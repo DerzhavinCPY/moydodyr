@@ -1,0 +1,45 @@
+.site-header__content, .site-navigation__content, .site-footer__content, .page-section { width: 100%; padding-inline: 32px; }
+.site-header__content { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
+#site-navigation { border-block: 1px solid var(--color-border); }
+.site-navigation__content { display: flex; flex-wrap: wrap; gap: 4px; padding-block: 10px; margin: 0; list-style: none; }
+.site-navigation__content li { display: flex; }
+#main-content { min-height: 430px; }
+.page-back { padding: 24px 32px 0; }
+.page-back + .page-section { padding-top: 16px; }
+.page-section { padding-block: 64px; }
+.page-section__heading { max-width: 760px; margin-bottom: 30px; }
+.page-section__heading > .entry-content:not(:empty) { margin-top: 16px; }
+.page-section h1 { margin: 0 0 12px; color: var(--color-primary); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; }
+.page-section p { color: var(--color-muted); }
+.hero { display: flex; gap: 40px; width: 100%; padding: 84px 32px; }
+.hero__content { flex: 1 1 0; min-width: 0; }
+.hero__content > * { max-width: 680px; }
+.hero h1 { margin: 0 0 16px; color: var(--color-primary); font-size: clamp(2.8rem, 6vw, 5rem); line-height: .95; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.hero__symbol { display: flex; flex: .6 1 0; align-items: center; justify-content: center; min-width: 180px; min-height: 250px; border-radius: 18px; color: var(--color-accent); background: var(--color-surface); font-size: clamp(5rem, 14vw, 10rem); }
+.contacts-list { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; }
+.contacts-list > div { flex: 1 1 calc(50% - 7px); min-width: 0; }
+.gallery-grid { display: flex; flex-wrap: wrap; gap: 20px; }
+.gallery-card { flex: 0 1 calc((100% - 40px) / 3); min-width: 0; }
+.card-list, .md-benefits-list, .md-staff-list { display: flex; flex-wrap: wrap; gap: 20px; }
+.card-list > article, .md-benefits-list > article, .md-staff-list > article { flex: 0 1 calc((100% - 40px) / 3); min-width: 0; }
+.section-addition { margin-top: 56px; }
+#site-footer { margin-top: 40px; color: #fff; background: var(--color-primary); }
+.site-footer__content { display: flex; justify-content: space-between; gap: 24px; padding-block: 28px; }
+.site-footer__contacts { display: flex; flex-direction: column; gap: 6px; text-align: right; }
+#site-footer p { margin: 6px 0 0; }
+@media (max-width: 800px) {
+    .contacts-list > div { flex-basis: 100%; }
+    .gallery-card, .card-list > article, .md-benefits-list > article, .md-staff-list > article { flex-basis: calc((100% - 20px) / 2); }
+}
+@media (max-width: 640px) {
+    .page-back { padding-inline: 16px; }
+    .site-header__content, .site-navigation__content, .site-footer__content, .page-section, .hero { padding-inline: 16px; }
+    .site-footer__content { align-items: flex-start; flex-direction: column; }
+    .site-footer__contacts { text-align: left; }
+    .page-section { padding-block: 44px; }
+    .hero { flex-direction: column; padding-block: 52px; }
+    .hero__symbol { flex-basis: auto; min-height: 160px; }
+    .gallery-grid, .card-list, .md-benefits-list, .md-staff-list { gap: 16px; }
+    .gallery-card, .card-list > article, .md-benefits-list > article, .md-staff-list > article { flex-basis: 100%; }
+}

@@ -1,0 +1,83 @@
+{
+  "status": "утверждено",
+  "images": [
+    {
+      "id": 1,
+      "image": "content/media/gallery/entrance.png",
+      "alt": "Въезд на территорию автомойки МойДодыр со шлагбаумами",
+      "caption": "Въезд на территорию"
+    },
+    {
+      "id": 2,
+      "image": "content/media/gallery/aerial.webp",
+      "alt": "Территория автомойки с офисом, моечными боксами и парковкой, вид сверху",
+      "caption": "Территория с высоты"
+    },
+    {
+      "id": 3,
+      "image": "content/media/gallery/office-exterior.webp",
+      "alt": "Офис и кафе автомойки с входом и парковкой справа",
+      "caption": "Вход в офис и кафе"
+    },
+    {
+      "id": 4,
+      "image": "content/media/gallery/parking.webp",
+      "alt": "Пять автомобилей на парковке справа от офиса автомойки",
+      "caption": "Парковка"
+    },
+    {
+      "id": 5,
+      "image": "content/media/gallery/reception.webp",
+      "alt": "Стойка ресепшена, администратор разговаривает по телефону",
+      "caption": "Ресепшен"
+    },
+    {
+      "id": 6,
+      "image": "content/media/gallery/barista.webp",
+      "alt": "Бариста за стойкой кафе с кофемашиной и витриной выпечки",
+      "caption": "Кафе и бариста"
+    },
+    {
+      "id": 7,
+      "image": "content/media/gallery/waiting-area.webp",
+      "alt": "Два посетителя в зоне ожидания, через окна видны моечные боксы",
+      "caption": "Зона ожидания"
+    },
+    {
+      "id": 8,
+      "image": "content/media/gallery/polo-exterior.webp",
+      "alt": "Белый Volkswagen Polo в моечном боксе",
+      "caption": "Volkswagen Polo"
+    },
+    {
+      "id": 9,
+      "image": "content/media/gallery/polo-interior.webp",
+      "alt": "Открытая дверь и чистый салон белого Volkswagen Polo",
+      "caption": "Volkswagen Polo"
+    },
+    {
+      "id": 10,
+      "image": "content/media/gallery/xtrail-foam.webp",
+      "alt": "Чёрный Nissan X-Trail с пеной в моечном боксе",
+      "caption": "Nissan X-Trail"
+    },
+    {
+      "id": 11,
+      "image": "content/media/gallery/xtrail-trunk.webp",
+      "alt": "Уборка багажника чёрного Nissan X-Trail пылесосом",
+      "caption": "Nissan X-Trail"
+    },
+    {
+      "id": 12,
+      "image": "content/media/gallery/prado-exterior.webp",
+      "alt": "Чёрный Toyota Land Cruiser Prado после мойки в боксе",
+      "caption": "Prado"
+    },
+    {
+      "id": 13,
+      "image": "content/media/gallery/prado-interior.webp",
+      "alt": "Чистый салон чёрного Toyota Land Cruiser Prado",
+      "caption": "Prado"
+    }
+  ]
+}

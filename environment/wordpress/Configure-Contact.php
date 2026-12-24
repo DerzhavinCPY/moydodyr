@@ -1,0 +1,42 @@
+<?php
+set_exception_handler(static function (Throwable $error): void { fwrite(STDERR, $error->getMessage() . "\n"); exit(1); });
+$settings = require __DIR__ . '/Bootstrap.php';
+if (!class_exists('WPCF7_ContactForm') || !md_messages_schema_ready()) throw new RuntimeException('Нужны Contact Form 7 и готовая таблица сообщений.');
+$data = json_decode(file_get_contents(dirname(__DIR__, 2) . '/content/imports/contact-form.json'), true, 512, JSON_THROW_ON_ERROR);
+if (($data['status'] ?? '') !== 'утверждено' || ($data['success_response'] ?? '') !== 'Спасибо! Ваше сообщение принято.' || ($data['additional_settings'] ?? '') !== 'skip_mail: on') throw new RuntimeException('Конфигурация формы не совпадает с решением владельца.');
+$expected = ['md_name' => 'text*', 'md_email' => 'email*', 'md_message' => 'textarea*'];
+$parts = []; $found = [];
+foreach ($data['fields'] as $field) {
+    if (!isset($expected[$field['name']]) || $expected[$field['name']] !== $field['type'] || isset($found[$field['name']]) || !is_int($field['maxlength'])) throw new RuntimeException('Неверный состав полей формы.');
+    $found[$field['name']] = true;
+    $tag = '[' . $field['type'] . ' ' . $field['name'] . ' maxlength:' . $field['maxlength'];
+    if (isset($field['autocomplete']) && in_array($field['autocomplete'], ['name', 'email'], true)) $tag .= ' autocomplete:' . $field['autocomplete'];
+    $parts[] = '<label>' . esc_html($field['label']) . "\n" . $tag . ']</label>';
+}
+if (count($found) !== 3) throw new RuntimeException('Нужны все три обязательных поля.');
+$parts[] = '[submit "' . esc_attr($data['submit_label']) . '"]';
+$owned = get_posts(['post_type' => 'wpcf7_contact_form', 'post_status' => 'any', 'meta_key' => '_md_content_import_key', 'meta_value' => 'contact:main', 'posts_per_page' => 2]);
+if (count($owned) > 1) throw new RuntimeException('Повторная привязка формы; автоматический выбор запрещён.');
+$selected = md_messages_positive_id(get_option('md_messages_cf7_form_id', 0));
+if ($selected && (!$owned || $selected !== $owned[0]->ID)) throw new RuntimeException('Уже выбрана другая форма; её настройка не перезаписывается.');
+if (!$owned && get_posts(['post_type' => 'wpcf7_contact_form', 'post_status' => 'any', 'title' => $data['title'], 'posts_per_page' => 1])) throw new RuntimeException('Форма с таким именем имеет другое происхождение.');
+$form = $owned ? WPCF7_ContactForm::get_instance($owned[0]->ID) : WPCF7_ContactForm::get_template(['title' => $data['title'], 'locale' => $data['locale']]);
+$properties = $form->get_properties();
+$properties['form'] = implode("\n\n", $parts);
+$properties['additional_settings'] = $data['additional_settings'];
+$properties['messages'] = WPCF7_ContactForm::get_template(['locale' => $data['locale']])->prop('messages');
+$properties['messages']['mail_sent_ok'] = $data['success_response'];
+$properties['mail']['subject'] = 'Сообщение с сайта [_site_title]';
+$properties['mail']['body'] = "Имя: [md_name]\nEmail: [md_email]\n\n[md_message]";
+$properties['mail']['additional_headers'] = '';
+$properties['mail']['attachments'] = '';
+$properties['mail_2']['active'] = false;
+$form->set_properties($properties);
+$form->set_title($data['title']);
+$form->set_locale($data['locale']);
+$id = $form->save();
+if (!$id) throw new RuntimeException('Форма не сохранена.');
+update_post_meta($id, '_md_content_import_key', 'contact:main');
+update_option('md_messages_cf7_form_id', $id, false);
+if (!md_messages_form_ready(false, $id)) throw new RuntimeException('Сохранённая форма не прошла проверку готовности.');
+echo 'Контактная форма настроена. ID: ' . $id . ". Исходящая почта отключена.\n";

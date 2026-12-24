@@ -1,0 +1,68 @@
+.site-logo { display: inline-flex; align-items: center; gap: 9px; color: var(--color-primary); font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.site-logo__mark { color: var(--color-accent); font-size: 1.6rem; }
+.site-header__login { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--color-primary); font-weight: 700; text-decoration: none; }
+.site-header__login:hover, .site-header__login:focus-visible { color: var(--color-accent); text-decoration: underline; text-underline-offset: 4px; }
+.site-navigation__link { padding: 8px 12px; border-radius: 6px; color: var(--color-primary); font-weight: 700; text-decoration: none; }
+.site-navigation__link:hover, .site-navigation__link:focus-visible, .site-navigation__link--current { color: #fff; background: var(--color-primary); }
+.page-back__link { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 6px; color: var(--color-primary); text-decoration: none; }
+.page-back__link:hover, .page-back__link:focus-visible { background: var(--color-surface); }
+.eyebrow { margin: 0 0 8px; color: var(--color-accent) !important; font-size: .9rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.button, .comment-form .submit, .wpcf7-submit { display: inline-block; padding: 12px 20px; border: 0; border-radius: 6px; color: #fff; background: var(--color-accent); font-weight: 700; text-decoration: none; cursor: pointer; }
+.button:hover, .button:focus-visible, .comment-form .submit:hover, .wpcf7-submit:hover { background: #ce5e11; }
+.button--secondary { color: var(--color-primary); background: #fff; border: 1px solid var(--color-primary); }
+.button--secondary:hover, .button--secondary:focus-visible { color: #fff; background: var(--color-primary); }
+.service-table-wrapper { margin-bottom: 24px; overflow-x: auto; border: 1px solid var(--color-border); border-radius: 10px; }
+.service-table { width: 100%; min-width: 720px; border-collapse: collapse; }
+.service-table--compact { min-width: 480px; }
+.service-table th, .service-table td { padding: 16px; border-bottom: 1px solid var(--color-border); text-align: left; }
+.service-table thead { color: #fff; background: var(--color-primary); }
+.service-table tbody tr:last-child th, .service-table tbody tr:last-child td { border-bottom: 0; }
+.booking-form { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding: 28px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-surface); }
+.booking-form fieldset { display: flex; flex-wrap: wrap; gap: 18px; width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; }
+.form-field { display: flex; flex: 0 1 calc((100% - 18px) / 2); flex-direction: column; gap: 6px; min-width: 0; }
+.form-field label, .wpcf7 label, .comment-form label { color: var(--color-primary); font-weight: 700; }
+.form-field input, .form-field select, .wpcf7 input:not([type="submit"]):not([type="hidden"]), .wpcf7 textarea, .comment-form input:not([type="submit"]):not([type="checkbox"]), .comment-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--color-border); border-radius: 6px; color: var(--color-text); background: #fff; }
+.form-field input:focus, .form-field select:focus { outline: 3px solid #f7c9a5; border-color: var(--color-accent); }
+.form-field__error { min-height: 20px; color: #a92d1f; font-size: .9rem; }
+.form-message { min-height: 24px; margin: 0; font-weight: 700; }
+.page-section .form-message--success { color: #1e6a43; }
+.booking-dialog { width: min(480px, calc(100% - 32px)); padding: 32px; border: 1px solid var(--color-border); border-radius: 12px; color: var(--color-text); background: #fff; box-shadow: 0 18px 50px #12355b33; }
+.booking-dialog::backdrop, .gallery-dialog::backdrop { background: #12355b99; }
+.booking-dialog h2 { margin: 0 0 12px; color: var(--color-primary); }
+.booking-dialog p { margin: 0; }
+.booking-dialog form { margin-top: 24px; }
+.contacts-list > div { padding: 16px; border-left: 4px solid var(--color-accent); background: var(--color-surface); overflow-wrap: anywhere; }
+.contacts-list dt { color: var(--color-primary); font-weight: 700; }
+.contacts-list dd { margin: 4px 0 0; }
+.gallery-card { margin: 0; overflow: hidden; border: 1px solid var(--color-border); border-radius: 10px; }
+.gallery-card__open { display: block; width: 100%; padding: 0; border: 0; background: transparent; }
+.gallery-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+.gallery-card figcaption { padding: 12px 16px; color: var(--color-primary); font-weight: 700; }
+.gallery-dialog { width: min(1100px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 20px; border: 1px solid var(--color-border); border-radius: 12px; }
+.gallery-dialog img { display: block; width: 100%; height: min(65dvh, 680px); object-fit: contain; }
+.gallery-dialog__toolbar, .gallery-dialog__controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.gallery-dialog__toolbar { margin-bottom: 16px; }
+.content-card, .md-benefits-card, .md-staff-card { padding: 20px; border: 1px solid var(--color-border); border-radius: 10px; overflow-wrap: anywhere; }
+.content-card img, .md-benefits-card img, .md-staff-card img { display: block; width: 100%; height: auto; }
+.md-staff-card img { aspect-ratio: 1; object-fit: contain; }
+.content-card h2, .content-card h3, .md-benefits-card h3, .md-staff-card h3 { margin: 16px 0 12px; }
+.content-card dd { margin: 0 0 8px; font-weight: 700; }
+.entry-image { display: block; margin-bottom: 24px; }
+.staff-portrait { width: 100%; max-width: 480px; height: auto; }
+.staff-details dd { margin: 0 0 16px; }
+.staff-details dt { font-weight: 700; }
+.staff-experience { display: flex; align-items: baseline; gap: .35em; margin-bottom: 16px; white-space: nowrap; }
+.staff-experience dd { margin: 0; }
+.comments-area { margin-top: 48px; }
+.comment-list { padding-left: 24px; }
+.comment-list .children { padding-left: 20px; }
+.comment-body { margin-bottom: 24px; }
+.comment-form { max-width: 760px; }
+.comment-form label { display: block; }
+.comment-form-cookies-consent label { display: inline; }
+.pagination { margin-block: 32px; }
+.page-numbers { display: inline-block; padding: 8px 12px; }
+.widget { margin-block: 24px; }
+.md-benefits-terms, .md-staff-departments { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-left: 20px; }
+@media (max-width: 800px) { .form-field { flex-basis: 100%; } }
+@media (max-width: 640px) { .booking-form { padding: 20px; } .gallery-dialog { padding: 12px; } }

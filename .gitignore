@@ -1,0 +1,11 @@
+/environment/runtime/private/
+/environment/runtime/database/
+/environment/runtime/logs/
+/environment/runtime/*.json
+/environment/runtime/*.ini
+/environment/runtime/*.lock
+/environment/php/php.ini
+/source/wp-config.php
+/source/wp-content/uploads/
+/source/wp-content/cache/
+/temp/

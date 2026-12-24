@@ -1,0 +1,55 @@
+{
+  "status": "утверждено",
+  "pages": [
+    {
+      "slug": "home",
+      "title": "МойДодыр",
+      "content": "<p>Выберите подходящую услугу и заполните форму записи.</p>",
+      "navigation_label": "Главная",
+      "role": "front_page"
+    },
+    {
+      "slug": "services",
+      "title": "Услуги и цены",
+      "content": "<p>Стоимость зависит от типа автомобиля и выбранного вида мойки.</p>",
+      "navigation_label": "Услуги и цены"
+    },
+    {
+      "slug": "booking",
+      "title": "Запись на мойку",
+      "content": "<p>Выберите услугу, укажите контактные данные и отправьте заявку.</p>",
+      "navigation_label": "Запись"
+    },
+    {
+      "slug": "gallery",
+      "title": "Галерея",
+      "content": "<p>Территория, кафе и автомобили автомойки.</p>",
+      "navigation_label": "Галерея"
+    },
+    {
+      "slug": "contacts",
+      "title": "Контакты",
+      "content": "",
+      "navigation_label": "Контакты"
+    },
+    {
+      "slug": "about",
+      "title": "О компании",
+      "content": "",
+      "navigation_label": "О компании"
+    },
+    {
+      "slug": "news",
+      "title": "Новости",
+      "content": "",
+      "navigation_label": "Новости",
+      "role": "posts_page"
+    },
+    {
+      "slug": "cafe",
+      "title": "Кафе",
+      "content": "",
+      "navigation_label": "Кафе"
+    }
+  ]
+}

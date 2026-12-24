@@ -1,0 +1,9 @@
+* -text
+/environment/runtime/** -whitespace
+/source/wp-admin/** -whitespace
+/source/wp-includes/** -whitespace
+/source/*.php -whitespace
+/source/*.html -whitespace
+/source/wp-content/plugins/contact-form-7/** -whitespace
+/source/wp-content/plugins/all-in-one-seo-pack/** -whitespace
+/source/wp-content/themes/twenty*/** -whitespace

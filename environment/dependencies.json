@@ -1,0 +1,53 @@
+{
+  "wordpress": {
+    "version": "7.1.5",
+    "url": "https://wordpress.org/wordpress-7.1.5.zip",
+    "sha256": "cd44160a3fcce179fe170331132fcfc05e84e2f9284e2aad38df2aea6edeaab1",
+    "verified_files": 3735,
+    "checksums_url": "https://api.wordpress.org/core/checksums/1.0/?version=7.1.5&locale=en_US"
+  },
+  "contact_form_7": {
+    "version": "6.2.6",
+    "url": "https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip",
+    "sha256": "888061ac9498860ea6576ef1f82548e2ecbf55bb8dfaa0631f16149605d1247a",
+    "verified_files": 218,
+    "checksums_url": "https://downloads.wordpress.org/plugin-checksums/contact-form-7/6.2.6.json"
+  },
+  "mariadb": {
+    "version": "11.4.14",
+    "url": "https://downloads.mariadb.org/rest-api/mariadb/11.4.14/mariadb-11.4.14-winx64.zip",
+    "sha256": "9d9b410eb7b65f6616f29d933d76ee90cf7af4ba179a2d437e0f09f5bf6650df"
+  },
+  "wordpress_ru_RU": {
+    "version": "7.1.5",
+    "url": "https://downloads.wordpress.org/translation/core/7.1.5/ru_RU.zip",
+    "sha256": "c4f2666a845abe808aa63326b918ff0bdfe763eaaef2b402bf5684052431774c"
+  },
+  "php": {
+    "version": "8.5.13",
+    "origin": "existing_executable",
+    "portable_path": "environment/runtime/php/php.exe",
+    "portable_sha256": "b778d5c1760b6aa85f7fc0aae8dc066897af8bd546c16bb21f49439ae79d4666",
+    "configuration_template": "environment/php/php.ini.template"
+  },
+  "contact_form_7_ru_RU": {
+    "version": "6.2.6",
+    "url": "https://downloads.wordpress.org/translation/plugin/contact-form-7/6.2.6/ru_RU.zip",
+    "sha256": "b54eb2d2cd2347385e123ed2ae339d6daa17cefc6465e6e50c1de5021754f520"
+  },
+  "aioseo": {
+    "version": "5.0.5.1",
+    "url": "https://downloads.wordpress.org/plugin/all-in-one-seo-pack.5.0.5.1.zip",
+    "sha256": "71d4373af0b205bb013593fe4820aa5af47f142fab307604f7168037bdf9fb2d",
+    "verified_files": 1291,
+    "checksums_url": "https://downloads.wordpress.org/plugin-checksums/all-in-one-seo-pack/5.0.5.1.json",
+    "requires_wordpress": "5.7",
+    "requires_php": "7.4",
+    "catalog_tested_wordpress": "7.1.5"
+  },
+  "aioseo_ru_RU": {
+    "version": "5.0.5.1",
+    "url": "https://downloads.wordpress.org/translation/plugin/all-in-one-seo-pack/5.0.5.1/ru_RU.zip",
+    "sha256": "16ed60d75bfa712de27ddd8932b0428731486694ebac491032b0ba7456c12249"
+  }
+}

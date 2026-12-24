@@ -1,0 +1,225 @@
+{
+  "status": "утверждено",
+  "people": [
+    {
+      "id": 1,
+      "name": "Андрей Кузнецов",
+      "age": 28,
+      "department": "Моечный участок",
+      "position": "Мастер участка мойки",
+      "experience_years": 6,
+      "specialization": "Организация работы моечного участка",
+      "photo": "content/media/staff/01-wash-supervisor.png"
+    },
+    {
+      "id": 2,
+      "name": "Илья Воронов",
+      "age": 24,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 2,
+      "specialization": "Экспресс-мойка",
+      "photo": "content/media/staff/02-wash-attendant.png"
+    },
+    {
+      "id": 3,
+      "name": "Мария Сергеева",
+      "age": 23,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 2,
+      "specialization": "Стандартная мойка",
+      "photo": "content/media/staff/03-wash-attendant.png"
+    },
+    {
+      "id": 4,
+      "name": "Тимур Галиуллин",
+      "age": 26,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 4,
+      "specialization": "Комплексная мойка",
+      "photo": "content/media/staff/04-wash-attendant.png"
+    },
+    {
+      "id": 5,
+      "name": "Дарья Климова",
+      "age": 22,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 1,
+      "specialization": "Экспресс-мойка",
+      "photo": "content/media/staff/05-wash-attendant.png"
+    },
+    {
+      "id": 6,
+      "name": "Максим Беляев",
+      "age": 25,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 3,
+      "specialization": "Стандартная мойка",
+      "photo": "content/media/staff/06-wash-attendant.png"
+    },
+    {
+      "id": 7,
+      "name": "Алина Фролова",
+      "age": 24,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 3,
+      "specialization": "Комплексная мойка",
+      "photo": "content/media/staff/07-wash-attendant.png"
+    },
+    {
+      "id": 8,
+      "name": "Никита Орлов",
+      "age": 21,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 1,
+      "specialization": "Экспресс-мойка",
+      "photo": "content/media/staff/08-wash-attendant.png"
+    },
+    {
+      "id": 9,
+      "name": "Кирилл Морозов",
+      "age": 27,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 5,
+      "specialization": "Стандартная мойка",
+      "photo": "content/media/staff/09-wash-attendant.png"
+    },
+    {
+      "id": 10,
+      "name": "Софья Миронова",
+      "age": 23,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 2,
+      "specialization": "Комплексная мойка",
+      "photo": "content/media/staff/10-wash-attendant.png"
+    },
+    {
+      "id": 11,
+      "name": "Егор Савельев",
+      "age": 26,
+      "department": "Моечный участок",
+      "position": "Мойщик автомобилей",
+      "experience_years": 4,
+      "specialization": "Стандартная мойка",
+      "photo": "content/media/staff/11-wash-attendant.png"
+    },
+    {
+      "id": 12,
+      "name": "Анна Лебедева",
+      "age": 26,
+      "department": "Клиентский сервис",
+      "position": "Администратор ресепшена",
+      "experience_years": 4,
+      "specialization": "Приём и сопровождение клиентов",
+      "photo": "content/media/staff/12-administrator.png"
+    },
+    {
+      "id": 13,
+      "name": "Марк Соколов",
+      "age": 25,
+      "department": "Кафе",
+      "position": "Продавец-бариста",
+      "experience_years": 4,
+      "specialization": "Кофе и чай",
+      "photo": "content/media/staff/13-barista.png"
+    },
+    {
+      "id": 14,
+      "name": "Виктория Никифорова",
+      "age": 27,
+      "department": "Кафе",
+      "position": "Пекарь",
+      "experience_years": 5,
+      "specialization": "Выпечка и вторые блюда",
+      "photo": "content/media/staff/14-baker.png"
+    },
+    {
+      "id": 15,
+      "name": "Полина Громова",
+      "age": 24,
+      "department": "Кафе",
+      "position": "Кулинар",
+      "experience_years": 3,
+      "specialization": "Авторские сладости",
+      "photo": "content/media/staff/15-culinary.png"
+    },
+    {
+      "id": 16,
+      "name": "Роман Сидоров",
+      "age": 28,
+      "department": "Ремонтный цех",
+      "position": "Мастер ремонтного цеха",
+      "experience_years": 6,
+      "specialization": "Шиномонтаж",
+      "photo": "content/media/staff/16-repair-technician.png"
+    },
+    {
+      "id": 17,
+      "name": "Арина Закирова",
+      "age": 27,
+      "department": "Ремонтный цех",
+      "position": "Мастер ремонтного цеха",
+      "experience_years": 5,
+      "specialization": "Сход-развал",
+      "photo": "content/media/staff/17-repair-technician.png"
+    },
+    {
+      "id": 18,
+      "name": "Дмитрий Корнеев",
+      "age": 27,
+      "department": "Техническая служба",
+      "position": "Слесарь",
+      "experience_years": 6,
+      "specialization": "Обслуживание оборудования комплекса",
+      "photo": "content/media/staff/18-mechanic.png"
+    },
+    {
+      "id": 19,
+      "name": "Алексей Петров",
+      "age": 46,
+      "department": "Техническая служба",
+      "position": "Главный инженер",
+      "experience_years": 7,
+      "specialization": "Инженерные системы комплекса",
+      "photo": "content/media/staff/19-chief-engineer.png"
+    },
+    {
+      "id": 20,
+      "name": "Олег Захаров",
+      "age": 25,
+      "department": "Техническая служба",
+      "position": "Дворник",
+      "experience_years": 3,
+      "specialization": "Уход за территорией комплекса",
+      "photo": "content/media/staff/20-groundskeeper.png"
+    },
+    {
+      "id": 21,
+      "name": "Екатерина Волкова",
+      "age": 39,
+      "department": "Руководство комплекса",
+      "position": "Директор комплекса",
+      "experience_years": 8,
+      "specialization": "Управление комплексом",
+      "photo": "content/media/staff/21-director.png"
+    },
+    {
+      "id": 22,
+      "name": "Ирина Власова",
+      "age": 36,
+      "department": "Бухгалтерия",
+      "position": "Бухгалтер",
+      "experience_years": 5,
+      "specialization": "Учёт и расчёты",
+      "photo": "content/media/staff/22-accountant.png"
+    }
+  ]
+}

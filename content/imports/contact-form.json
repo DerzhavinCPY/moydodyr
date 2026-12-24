@@ -1,0 +1,13 @@
+{
+  "status": "утверждено",
+  "title": "Обратная связь",
+  "locale": "ru_RU",
+  "success_response": "Спасибо! Ваше сообщение принято.",
+  "additional_settings": "skip_mail: on",
+  "fields": [
+    { "name": "md_name", "label": "Имя", "type": "text*", "maxlength": 400, "autocomplete": "name" },
+    { "name": "md_email", "label": "Email", "type": "email*", "maxlength": 508, "autocomplete": "email" },
+    { "name": "md_message", "label": "Сообщение", "type": "textarea*", "maxlength": 20000 }
+  ],
+  "submit_label": "Отправить сообщение"
+}

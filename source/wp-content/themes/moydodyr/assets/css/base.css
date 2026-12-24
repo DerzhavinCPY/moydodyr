@@ -1,0 +1,30 @@
+:root {
+    --color-background: #fff;
+    --color-surface: #f4f7fb;
+    --color-primary: #12355b;
+    --color-accent: #ef7d22;
+    --color-text: #1e2b38;
+    --color-muted: #5d6b78;
+    --color-border: #d6e0ea;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; color: var(--color-text); background: var(--color-background); font-family: Arial, Helvetica, sans-serif; line-height: 1.5; }
+a { color: inherit; overflow-wrap: anywhere; }
+button, input, select, textarea { font: inherit; }
+img { max-width: 100%; height: auto; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .65; }
+:focus-visible { outline: 3px solid #f7c9a5; outline-offset: 3px; }
+h2, h3 { color: var(--color-primary); }
+.screen-reader-text { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; top: -60px; left: 16px; z-index: 100; padding: 10px 14px; color: #fff; background: var(--color-primary); }
+.skip-link:focus { top: 16px; }
+.entry-content { overflow-wrap: anywhere; }
+.entry-content > :first-child { margin-top: 0; }
+.entry-content > :last-child { margin-bottom: 0; }
+.entry-content iframe, .entry-content video { max-width: 100%; }
+.alignleft { float: left; margin: 0 24px 16px 0; }
+.alignright { float: right; margin: 0 0 16px 24px; }
+.aligncenter { display: block; margin-inline: auto; }
+.wp-caption { max-width: 100%; }
+.wp-caption-text { font-size: .9rem; }
